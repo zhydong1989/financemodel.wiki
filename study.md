@@ -7,3 +7,6 @@ http://www.cnblogs.com/foley/p/5582358.html
 https://www.zhihu.com/question/24542658
 https://www.ricequant.com/community/topic/49/%E9%85%8D%E5%AF%B9%E4%BA%A4%E6%98%93-revised-version
 http://wenku.baidu.com/link?url=oS3SuEbmjZRVOmJWho9tR3WzDe9MENJhUh4jm9JT_EZtrLUUVfVlQLuXKPixhWLOWBrL0i8PEce04FCJI83fHV3i7GWdODPQoX42iuHlsQ_
+
+4.取数据
+/home/lyt/workspace/KnowledgeGraph_3.1_20170220/ontologylib/src/datasource/commonapi/plugin

@@ -10,3 +10,6 @@ http://wenku.baidu.com/link?url=oS3SuEbmjZRVOmJWho9tR3WzDe9MENJhUh4jm9JT_EZtrLUU
 
 4.取数据
 /home/lyt/workspace/KnowledgeGraph_3.1_20170220/ontologylib/src/datasource/commonapi/plugin
+
+5. ricequant 成交量
+https://www.ricequant.com/community/topic/2752/

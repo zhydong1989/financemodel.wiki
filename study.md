@@ -13,3 +13,6 @@ http://wenku.baidu.com/link?url=oS3SuEbmjZRVOmJWho9tR3WzDe9MENJhUh4jm9JT_EZtrLUU
 
 5. ricequant 成交量
 https://www.ricequant.com/community/topic/2752/
+
+6.深度神经网络
+https://www.ricequant.com/community/topic/2436//2

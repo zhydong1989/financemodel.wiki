@@ -18,3 +18,5 @@ https://www.ricequant.com/community/topic/2752/
 
 6.深度神经网络
 https://www.ricequant.com/community/topic/2436//2
+7. svm
+http://www.dataguru.cn/thread-371987-1-1.html

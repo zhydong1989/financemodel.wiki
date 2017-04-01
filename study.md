@@ -20,3 +20,6 @@ https://www.ricequant.com/community/topic/2752/
 https://www.ricequant.com/community/topic/2436//2
 7. svm
 http://www.dataguru.cn/thread-371987-1-1.html
+8.Ng 网易公开课：
+http://open.163.com/special/opencourse/machinelearning.html
+9. http://blog.csdn.net/silence1214/article/details/7734821

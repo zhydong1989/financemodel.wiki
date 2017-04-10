@@ -23,3 +23,4 @@ http://www.dataguru.cn/thread-371987-1-1.html
 8.Ng 网易公开课：
 http://open.163.com/special/opencourse/machinelearning.html
 9. http://blog.csdn.net/silence1214/article/details/7734821
+10. https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers

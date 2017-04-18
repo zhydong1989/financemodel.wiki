@@ -24,3 +24,4 @@ http://www.dataguru.cn/thread-371987-1-1.html
 http://open.163.com/special/opencourse/machinelearning.html
 9. http://blog.csdn.net/silence1214/article/details/7734821
 10. https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers
+11. https://github.com/SamuelePolimi/TreasureBot 增强学习solve financial problem (buy and sell stocks perhaps
